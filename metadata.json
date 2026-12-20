@@ -1,0 +1,6 @@
+{
+  "name": "BanglaID",
+  "description": "All-in-one national digital identity and citizen services concept app for Bangladesh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

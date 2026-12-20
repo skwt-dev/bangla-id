@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BanglaID</string>
+    <string name="cd_citizen_portrait">Citizen Smart ID Portrait</string>
+    <string name="cd_onboarding_hero">BanglaID Digital Shield Illustration</string>
+    <string name="cd_qr_code">Verified Digital Identity QR Code</string>
+    <string name="cd_nfc_wave">Contactless NFC Identity Tap</string>
+    <string name="cd_notifications">Notifications and Alerts</string>
+    <string name="cd_back">Navigate Back</string>
+    <string name="cd_verified_badge">Government Verified Identity</string>
+</resources>
